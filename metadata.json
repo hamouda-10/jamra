@@ -1,0 +1,8 @@
+{
+  "name": "جمرة | Jamra",
+  "description": "من شاورما الصاج إلى كباب الفحم. تصفّح منيو جمرة، جهّز وجبتك واختر فرعك في عمّان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

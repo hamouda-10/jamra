@@ -4,8 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#620604">
-  <title>جمرة | شاورما ومشاوي عَ الفحم في عمّان</title>
-  <meta name="description" content="من شاورما الصاج إلى كباب الفحم. تصفّح منيو جمرة، جهّز وجبتك واختر فرعك في عمّان.">
+  <title>جمرة | شاورما ومشاوي عَ الفحم في مصر</title>
+  <meta name="description" content="متجر ومطعم جمرة في مصر: أكثر من 60 صنف من الشاورما، البرغر، المشاوي، الوجبات، السلطات، المشروبات والحلويات بأسعار الجنيه المصري وخيارات دفع محلية متنوعة.">
+  <meta property="og:title" content="جمرة | شاورما ومشاوي عَ الفحم في مصر">
+  <meta property="og:description" content="تصفّح أكثر من 60 منتج بأسعار الجنيه المصري مع توصيل سريع ودفع عند الاستلام أو فودافون كاش أو إنستا باي أو فيزا وميزة.">
   <link rel="icon" href="assets/flame.svg">
   <link rel="preload" as="image" href="assets/shawarma.webp">
   <link rel="stylesheet" href="style.css">
@@ -33,130 +35,199 @@
     <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C6 16 2 13 2 8.7 2 3 9 1 12 6.3 15 1 22 3 22 8.7 22 13 18 16 12 21Z"/></symbol>
     <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
     <symbol id="hamburger" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M9 18h13"/></symbol>
+    <symbol id="cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6 12h.01M18 12h.01"/></symbol>
+    <symbol id="card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></symbol>
+    <symbol id="wallet" viewBox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><circle cx="16.5" cy="13" r="1.2"/></symbol>
+    <symbol id="instapay" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-12h-7l0-8Z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="receipt" viewBox="0 0 24 24"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21V3Z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+    <symbol id="tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.3"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
     <symbol id="rays" viewBox="0 0 66 62" stroke="none" fill="currentColor"><path d="M52 37C35 5 42-3 48 1Q54 5 52 37M41 46C-8 25 9 13 18 22Q30 30 41 46M34 56C-1 50-4 56 3 61Q9 64 34 56"/></symbol>
   </svg>
-  <a class="skip" href="#menu">انتقل للمنيو</a>
+  <a class="skip" href="#menu">انتقل للمتجر</a>
   <header id="header">
     <div class="shell topbar">
       <button class="mobile-menu circle" data-do="navigation" aria-label="فتح القائمة"><svg class="i"><use href="#hamburger"/></svg></button>
       <a href="#home" class="brand" aria-label="جمرة، الرئيسية"><img src="assets/flame.svg" alt="" width="47" height="56">جمرة</a>
       <nav aria-label="التنقل الرئيسي" id="links">
         <a href="#home" aria-current="location">الرئيسية</a>
-        <a href="#menu" data-do="all">المنيو</a>
+        <a href="#menu" data-do="all">المتجر</a>
         <a href="#offer">العروض</a>
         <a href="#about">حكايتنا</a>
         <a href="#branches">فروعنا</a>
       </nav>
       <div class="tools">
-        <button class="circle search" data-do="search" aria-label="ابحث في المنيو"><svg class="i"><use href="#search"/></svg></button>
+        <button class="circle search" data-do="search" aria-label="ابحث في المتجر"><svg class="i"><use href="#search"/></svg></button>
         <button class="circle saved" data-do="saved" aria-label="المفضلة"><svg class="i"><use href="#heart"/></svg></button>
+        <button class="circle orders-btn" data-do="orders" aria-label="طلباتي"><svg class="i"><use href="#receipt"/></svg></button>
         <button class="bag-btn" data-do="bag" aria-label="افتح السلة"><svg class="i"><use href="#bag"/></svg><span>سلّتي</span><b data-count>0</b></button>
       </div>
     </div>
   </header>
   <main>
-    <section class="hero" id="home" aria-label="اختيارات جمرة" aria-roledescription="عارض شرائح">
-      <div class="stage">
-        <img class="slide active" src="assets/shawarma.webp" fetchpriority="high" alt="لفّات شاورما دجاج بخبز الصاج المحمّر">
-        <img class="slide" src="assets/burger.webp" fetchpriority="low" alt="برغر لحم بطبقتين من الجبنة" aria-hidden="true">
-        <img class="slide" src="assets/grill.webp" fetchpriority="low" alt="أسياخ مشاوي مشكّلة" aria-hidden="true">
-      </div>
-      <div class="shell hero-wrap">
-        <div class="hero-copy">
-          <div aria-live="polite" aria-atomic="true" id="heroText">
-            <h1><span class="first"><span id="first">شاورما</span><svg class="rays" aria-hidden="true"><use href="#rays"/></svg></span>
-              <span class="second"><span id="second">عَ الفحم</span>
-                <svg class="brush" viewBox="0 0 400 36" aria-hidden="true"><path d="M2 30C92-3 302-7 395 11l-21 2 24 4C273 9 131 13 6 32L26 26Z"/><path d="M98 29Q246 1 367 25Q270 16 98 29Z"/></svg>
-              </span>
-            </h1>
-            <p id="summary">دجاج متبّل على طريقتنا، ثوميّة ومخلّل، بلفّة صاج مقرمشة طالعة من عَ الفحم.</p>
-          </div>
-          <div class="hero-actions">
-            <button class="btn gold" id="heroOrder" data-product="saj">اطلب الآن <svg class="i"><use href="#arrow"/></svg></button>
-            <a href="#menu" class="btn outline" data-do="all"><svg class="i"><use href="#grid"/></svg> تصفّح المنيو</a>
-          </div>
+    <div class="hero-track" id="home" aria-label="عرض أصناف جمرة">
+      <section class="hero" aria-label="اختيارات جمرة" aria-roledescription="عارض شرائح مرتبط بالتمرير">
+        <div class="stage">
+          <img class="slide active" src="assets/shawarma.webp" fetchpriority="high" alt="لفّات شاورما دجاج بخبز الصاج المحمّر">
+          <img class="slide" src="assets/burger.webp" fetchpriority="low" alt="برغر لحم بطبقتين من الجبنة" aria-hidden="true">
+          <img class="slide" src="assets/grill.webp" fetchpriority="low" alt="أسياخ مشاوي مشكّلة عَ الفحم" aria-hidden="true">
+          <img class="slide" src="assets/familybox.jpg" fetchpriority="low" alt="بوكس العيلة المشاوي والشاورما" aria-hidden="true">
         </div>
-        <div class="price-mark">
-          <svg class="sketch" viewBox="0 0 107 62" aria-hidden="true"><path d="M103 15C80 65 16 56 7 9m-3 22L6 5l23 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span><strong id="heroPrice" dir="ltr">2.50</strong>دينار</span>
-        </div>
-        <div class="controls">
-          <button class="circle" data-shift="-1" aria-label="الطبق السابق"><svg class="i"><use href="#back"/></svg></button>
-          <div class="dots">
-            <button data-slide="0" aria-label="شاورما" aria-pressed="true"></button>
-            <button data-slide="1" aria-label="برغر" aria-pressed="false"></button>
-            <button data-slide="2" aria-label="مشاوي" aria-pressed="false"></button>
+        <div class="shell hero-wrap">
+          <div class="hero-copy">
+            <div aria-live="polite" aria-atomic="true" id="heroText">
+              <p class="hero-kicker" id="heroKicker">٠١ / ٠٤ · شاورما عَ الفحم</p>
+              <h1><span class="first"><span id="first">شاورما</span><svg class="rays" aria-hidden="true"><use href="#rays"/></svg></span>
+                <span class="second"><span id="second">عَ الفحم</span>
+                  <svg class="brush" viewBox="0 0 400 36" aria-hidden="true"><path d="M2 30C92-3 302-7 395 11l-21 2 24 4C273 9 131 13 6 32L26 26Z"/><path d="M98 29Q246 1 367 25Q270 16 98 29Z"/></svg>
+                </span>
+              </h1>
+              <p id="summary">دجاج متبّل على طريقتنا، تومية ومخلّل، بلفّة صاج مقرمشة طالعة من عَ الفحم مباشرة.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn gold" id="heroOrder" data-product="saj">اطلب الآن <svg class="i"><use href="#arrow"/></svg></button>
+              <a href="#menu" class="btn outline" data-do="all"><svg class="i"><use href="#grid"/></svg> تصفّح المتجر</a>
+            </div>
+            <p class="scroll-hint" id="scrollHint"><svg class="i"><use href="#down"/></svg> مرّر لأسفل للتقليب بين الصور</p>
           </div>
-          <button class="circle" data-shift="1" aria-label="الطبق التالي"><svg class="i"><use href="#arrow"/></svg></button>
+          <div class="price-mark">
+            <svg class="sketch" viewBox="0 0 107 62" aria-hidden="true"><path d="M103 15C80 65 16 56 7 9m-3 22L6 5l23 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><strong id="heroPrice" dir="ltr">110</strong>ج.م</span>
+          </div>
+          <div class="controls">
+            <button class="circle" data-shift="-1" aria-label="الطبق السابق"><svg class="i"><use href="#back"/></svg></button>
+            <div class="dots">
+              <button data-slide="0" aria-label="شاورما" aria-pressed="true"></button>
+              <button data-slide="1" aria-label="برغر" aria-pressed="false"></button>
+              <button data-slide="2" aria-label="مشاوي" aria-pressed="false"></button>
+              <button data-slide="3" aria-label="بوكس العيلة" aria-pressed="false"></button>
+            </div>
+            <button class="circle" data-shift="1" aria-label="الطبق التالي"><svg class="i"><use href="#arrow"/></svg></button>
+          </div>
+          <div class="hero-progress" aria-hidden="true"><span id="heroProgress"></span></div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
+
     <section class="shell categories" aria-label="تصفّح حسب الصنف" id="menu">
       <button class="circle cat-step" aria-label="التصنيفات السابقة" data-step="-1"><svg class="i"><use href="#back"/></svg></button>
       <div id="categories"></div>
       <button class="circle cat-step" aria-label="التصنيفات التالية" data-step="1"><svg class="i"><use href="#arrow"/></svg></button>
     </section>
+
     <section class="shell selection" id="dishes" aria-labelledby="dishesTitle">
       <div class="menu-heading">
-        <h2 id="dishesTitle" tabindex="-1">الأكثر طلبًا</h2>
-        <button class="show-all" id="expand" data-do="all">كل المنيو <svg class="i"><use href="#arrow"/></svg></button>
+        <div>
+          <h2 id="dishesTitle" tabindex="-1">منتجات جمرة</h2>
+          <p class="menu-meta" id="menuMeta"></p>
+        </div>
+        <button class="show-all" id="expand" data-do="all">عرض كل المنتجات <svg class="i"><use href="#arrow"/></svg></button>
       </div>
+
+      <div class="shop-toolbar" aria-label="أدوات البحث والترتيب">
+        <label class="toolbar-search">
+          <svg class="i" aria-hidden="true"><use href="#search"/></svg>
+          <input type="search" id="inlineSearch" placeholder="ابحث عن شاورما، برغر، كفتة، كركديه...">
+        </label>
+        <div class="toolbar-filters">
+          <label class="toolbar-select">
+            <span class="sr-only">الترتيب</span>
+            <select id="sortSelect" aria-label="ترتيب المنتجات">
+              <option value="featured">الأكثر طلبًا</option>
+              <option value="price-asc">السعر: الأقل أولًا</option>
+              <option value="price-desc">السعر: الأعلى أولًا</option>
+              <option value="name">الترتيب الأبجدي</option>
+            </select>
+          </label>
+          <label class="toolbar-select">
+            <span class="sr-only">السعر</span>
+            <select id="priceSelect" aria-label="تصفية حسب السعر">
+              <option value="all">كل الأسعار</option>
+              <option value="under100">أقل من 100 ج.م</option>
+              <option value="100to250">100 – 250 ج.م</option>
+              <option value="over250">أكثر من 250 ج.م</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
       <div class="products" id="products"></div>
+      <div class="load-more-wrap" id="loadMoreWrap"></div>
     </section>
+
     <section class="shell offer" id="offer" aria-labelledby="offerTitle">
       <div class="deal-copy">
         <span class="script">عرض لشخصين</span>
         <h2 id="offerTitle">أنا وإنت</h2>
-        <p>لفّتين شاورما، بطاطا كبيرة وثوميّة، ومعهم كاستين ليمون ونعنع.</p>
-        <button class="btn hot" data-product="offer">اطلب العرض <b>7.50 د.أ</b><svg class="i"><use href="#arrow"/></svg></button>
+        <p>لفّتين شاورما عَ الفحم، بطاطا جمرة كبيرة وتومية، ومعهم كاستين ليمون ونعنع فريش.</p>
+        <button class="btn hot" data-product="offer">اطلب العرض <b dir="ltr">360 ج.م</b><svg class="i"><use href="#arrow"/></svg></button>
       </div>
       <div class="deal-img"><img src="assets/offer.webp" loading="lazy" width="1536" height="1024" alt="وجبة شاورما لشخصين مع البطاطا والليمون بالنعنع"></div>
     </section>
+
     <section class="shell build" id="build" aria-labelledby="buildTitle">
       <div class="build-content">
         <h2 id="buildTitle">وجبتك عَ ذوقك</h2>
-        <p>اختار الساندويش، وأضف اللي بتحبّه عَ الجنب.</p>
+        <p>اختار الساندويش، الجانبي، والمشروب — والسعر بيتحدّث فوراً بالجنيه المصري.</p>
         <form id="builder">
           <div id="choices"></div>
-          <button class="btn hot"><svg class="i"><use href="#bag"/></svg> أضف الوجبة <b id="comboPrice"></b></button>
+          <button class="btn hot"><svg class="i"><use href="#bag"/></svg> أضف الوجبة <b id="comboPrice" dir="ltr"></b></button>
         </form>
       </div>
       <div id="tray" aria-hidden="true"></div>
     </section>
+
+    <section class="shell payments-strip" aria-labelledby="paymentsTitle">
+      <div class="payments-head">
+        <h2 id="paymentsTitle">خيارات دفع مصرية مرنة</h2>
+        <p>ادفع بالطريقة التي تناسبك بالجنيه المصري · توصيل مجاني للطلبات فوق 600 ج.م</p>
+      </div>
+      <div class="payment-grid">
+        <div class="payment-item"><svg class="i"><use href="#cash"/></svg><div><strong>الدفع عند الاستلام</strong><small>كاش أو ماكينة فيزا مع المندوب</small></div></div>
+        <div class="payment-item"><svg class="i"><use href="#wallet"/></svg><div><strong>المحافظ الإلكترونية</strong><small>فودافون · أورنج · اتصالات · WE Pay</small></div></div>
+        <div class="payment-item"><svg class="i"><use href="#instapay"/></svg><div><strong>إنستا باي (InstaPay)</strong><small>تحويل لحظي مباشر بالجنيه المصري</small></div></div>
+        <div class="payment-item"><svg class="i"><use href="#card"/></svg><div><strong>فيزا · ماستركارد · ميزة</strong><small>دفع إلكتروني سريع وآمن للعرض</small></div></div>
+      </div>
+    </section>
+
     <section id="about" class="story">
       <img class="charcoal" src="assets/fire.webp" loading="lazy" width="1536" height="1024" alt="أسياخ الشيش طاووق فوق جمر منقل المطعم">
       <div class="shell">
         <div class="story-copy">
           <span class="script">حكاية جمرة</span>
           <h2>بلّشت بمنقل صغير</h2>
-          <p>بعمّان، كنّا نعرف إنّه الغدا قَرّب من ريحة الفحم بالحارة. ومن لمّة الجمعة حوالين منقل الدار، طلعت فكرة جمرة.</p>
-          <p>لليوم، مننقع الدجاج من بالليل باللبن والليمون، ومنحضّر الثوميّة كل صبح. وآخر خطوة قبل ما نلفّ طلبك، منحمّص الصاج عَ الجمر.</p>
-          <a class="btn gold" href="#branches"><svg class="i"><use href="#pin"/></svg>لاقينا بعمّان</a>
+          <p>من ريحة الفحم الأصيلة ولمّة العيلة يوم الجمعة، طلعت فكرة جمرة عشان نجمع لك الشاورما، البرغر، المشاوي، والحلويات الشرقية في متجر واحد سهل وسريع.</p>
+          <p>بننقع الفراخ واللحمة من بالليل بالتتبيلة الخاصة والليمون، ونحضّر التومية والطحينة يوميًا طازة. وآخر خطوة قبل التوصيل، بنحمّص الصاج عَ الجمر عشان يوصلك سخن.</p>
+          <a class="btn gold" href="#branches"><svg class="i"><use href="#pin"/></svg>فروعنا في مصر</a>
         </div>
       </div>
     </section>
+
     <div class="shell help">
       <section id="branches" aria-labelledby="branchTitle">
-        <h2 id="branchTitle">فروعنا بعمّان</h2>
-        <p>اختار الفرع اللي بناسبك لاستلام طلبك.</p>
+        <h2 id="branchTitle">فروعنا في مصر</h2>
+        <p>اختار الفرع الأقرب لك للاستلام السريع أو التوصيل.</p>
         <div id="branchOptions"></div>
       </section>
       <section id="faq" aria-labelledby="faqTitle">
         <h2 id="faqTitle">أسئلة بتتكرّر</h2>
-        <details><summary>كم أجرة التوصيل؟</summary><p>أجرة التوصيل داخل عمّان دينار ونص للطلب كامل. وإذا بتحب تستلم من الفرع، الاستلام مجاني.</p></details>
-        <details><summary>بقدر أطلب اللفّة بدون ثوم؟</summary><p>أكيد. افتح الصنف واكتب «بدون ثوم» أو أي تعديل بتحبّه في خانة الملاحظات قبل الإضافة للسلّة.</p></details>
-        <details><summary>كيف بغيّر فرع الاستلام؟</summary><p>اختار الفرع اللي بناسبك من قائمة الفروع هون، أو غيّره عند إتمام الطلب بعد اختيار «استلام من الفرع».</p></details>
-        <details><summary>هل الطلب من الموقع فعلي؟</summary><p>جمرة علامة افتراضية. بتقدر تجرّب الطلب ببيانات وهمية وتشوف الملخّص، من دون دفع أو إرسال الطلب لأي مطعم.</p></details>
+        <details><summary>كم رسوم التوصيل؟</summary><p>رسوم التوصيل داخل القاهرة والجيزة 45 ج.م فقط، والتوصيل مجاني تمامًا للطلبات بقيمة 600 ج.م أو أكثر. الاستلام من الفرع مجاني دائمًا.</p></details>
+        <details><summary>إيه طرق الدفع المتاحة؟</summary><p>تقدر تختار الدفع عند الاستلام (كاش أو فيزا مع المندوب)، فودافون كاش وباقي المحافظ الإلكترونية، تحويل إنستا باي (InstaPay)، أو بطاقات فيزا وماستركارد وميزة.</p></details>
+        <details><summary>هل في أحجام وإضافات لكل صنف؟</summary><p>أكيد! افتح أي منتج عشان تختار الحجم (وسط، كبير، إكسترا عائلي)، تضيف تومية أو جبنة شيدر أو بطاطا جانبية، وتكتب أي ملاحظات زي «بدون توم».</p></details>
+        <details><summary>هل في كود خصم للتجربة؟</summary><p>جرّب كود <strong>JAMRA10</strong> لخصم 10% داخل السلّة، أو <strong>FREE50</strong> لتوصيل مجاني على طلبك التجريبي.</p></details>
+        <details><summary>هل الطلب من الموقع فعلي؟</summary><p>الموقع تجربة تسوّق تفاعلية متكاملة ببيانات تجريبية. بتقدر تجرّب السلّة وطرق الدفع وتشوف إيصال الطلب وسجل الطلبات دون خصم فعلي أو إرسال خارجي.</p></details>
       </section>
     </div>
   </main>
   <footer>
     <div class="shell">
       <a class="brand" href="#home"><img src="assets/flame.svg" alt="" width="47" height="56">جمرة</a>
-      <nav aria-label="روابط سريعة"><a href="#menu" data-do="all">المنيو</a><a href="#offer">العروض</a><a href="#build">جهّز وجبتك</a><a href="#branches">الفروع</a><a href="#faq">الأسئلة</a></nav>
+      <nav aria-label="روابط سريعة"><a href="#menu" data-do="all">المتجر</a><a href="#offer">العروض</a><a href="#build">جهّز وجبتك</a><a href="#branches">الفروع</a><a href="#faq">الأسئلة</a></nav>
       <a href="#home" aria-label="العودة لأعلى الصفحة" class="circle top"><svg class="i"><use href="#back"/></svg></a>
     </div>
-    <div class="shell legal">© 2026 جمرة <span>تجربة تفاعلية لمطعم افتراضي في عمّان</span></div>
+    <div class="shell legal">© 2026 جمرة مصر <span>تجربة متجر تفاعلي بأسعار الجنيه المصري · خط الرقعة العربي</span></div>
   </footer>
   <dialog id="popup" aria-labelledby="popupTitle"></dialog>
   <div id="notice" role="status"></div>
